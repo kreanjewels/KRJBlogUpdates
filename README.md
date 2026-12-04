@@ -1,8 +1,8 @@
 # KRJBlogUpdates
 
-A dated collection of original Markdown notes on news and market developments affecting the diamond, jewellery, gemstone and luxury-retail industries.
+A globally focused dated collection of original Markdown notes on news and market developments across the diamond, jewellery, gemstone and luxury-retail industries.
 
-Each note distinguishes reported developments from market analysis and commercial implications.
+The archive covers rough and polished trade, retail, mining, auctions, policy and lab-grown-diamond developments across multiple regions. Each note distinguishes reported developments from market analysis and commercial implications.
 
 ## Daily notes
 
@@ -41,4 +41,24 @@ Each note distinguishes reported developments from market analysis and commercia
 - [2 December 2026 — Christie’s and De Beers launch the Botswana Star programme](daily-notes/2026-12-02-botswana-star.md)
 - [3 December 2026 — Mini Diamonds subsidiary launches an accessible lab-grown jewellery line](daily-notes/2026-12-03.md)
 - [4 December 2026 — Christie’s opens the public Botswana Star viewing programme in New York](daily-notes/2026-12-04.md)
+
+## International regional notes
+
+- [1 November 2026 — Antwerp selective polished-diamond demand](daily-notes/2026-11-01-antwerp.md)
+- [3 November 2026 — Botswana beneficiation policy](daily-notes/2026-11-03-botswana.md)
+- [4 November 2026 — United States holiday jewellery retail](daily-notes/2026-11-04-us.md)
+- [5 November 2026 — Dubai as a global jewellery re-export hub](daily-notes/2026-11-05-dubai.md)
+- [6 November 2026 — European origin and disclosure requirements](daily-notes/2026-11-06-europe.md)
+- [7 November 2026 — London luxury-jewellery auctions](daily-notes/2026-11-07-london.md)
+- [10 November 2026 — China jewellery demand](daily-notes/2026-11-10-china.md)
+- [12 November 2026 — Hong Kong regional jewellery trade](daily-notes/2026-11-12-hong-kong.md)
+- [14 November 2026 — Israel's diamond manufacturing and trading sector](daily-notes/2026-11-14-israel.md)
+- [18 November 2026 — Middle Eastern wedding and festive jewellery](daily-notes/2026-11-18-middle-east.md)
+- [20 November 2026 — US jewellery tariff exposure](daily-notes/2026-11-20-us-trade.md)
+- [21 November 2026 — Hong Kong and Mainland China holiday sell-through](daily-notes/2026-11-21-hong-kong.md)
+- [25 November 2026 — G7 and EU diamond traceability](daily-notes/2026-11-25-g7.md)
+- [28 November 2026 — Sanctions and route risk in global diamond trade](daily-notes/2026-11-28-russia.md)
+- [1 December 2026 — Geneva auction market](daily-notes/2026-12-01-geneva.md)
+- [3 December 2026 — Southern African beneficiation and skills](daily-notes/2026-12-03-africa.md)
+- [4 December 2026 — New York provenance-led diamond retail](daily-notes/2026-12-04-new-york.md)
 
