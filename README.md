@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [5 December 2026 — India’s BIS moves to tighten gold-jewellery alloy controls](daily-notes/2026-12-05.md)
 - [1 November 2026 — Wedding and festive season puts lab-grown diamonds back in consideration](daily-notes/2026-11-01.md)
 - [2 November 2026 — Lab-grown diamonds move from novelty to informed, design-led demand](daily-notes/2026-11-02.md)
 - [3 November 2026 — Natural and lab-grown diamonds divide into different retail propositions](daily-notes/2026-11-03.md)
