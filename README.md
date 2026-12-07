@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [7 December 2026 — Kimberley Process ends New Delhi plenary without a joint communiqué](daily-notes/2026-12-07.md)
 - [6 December 2026 — Kimberley Process sets its next governance agenda as Ghana takes the chair](daily-notes/2026-12-06.md)
 - [5 December 2026 — India’s BIS moves to tighten gold-jewellery alloy controls](daily-notes/2026-12-05.md)
 - [1 November 2026 — Wedding and festive season puts lab-grown diamonds back in consideration](daily-notes/2026-11-01.md)
