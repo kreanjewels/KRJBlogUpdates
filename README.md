@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [8 December 2026 — Gen Z’s growing interest in loose gemstones points to a more personal jewellery retail model](daily-notes/2026-12-08.md)
 - [7 December 2026 — Kimberley Process ends New Delhi plenary without a joint communiqué](daily-notes/2026-12-07.md)
 - [6 December 2026 — Kimberley Process sets its next governance agenda as Ghana takes the chair](daily-notes/2026-12-06.md)
 - [5 December 2026 — India’s BIS moves to tighten gold-jewellery alloy controls](daily-notes/2026-12-05.md)
