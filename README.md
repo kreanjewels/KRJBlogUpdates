@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [9 December 2026 — Richemont’s uncertainty adds a new obstacle to the proposed De Beers sale](daily-notes/2026-12-09.md)
 - [8 December 2026 — Gen Z’s growing interest in loose gemstones points to a more personal jewellery retail model](daily-notes/2026-12-08.md)
 - [7 December 2026 — Kimberley Process ends New Delhi plenary without a joint communiqué](daily-notes/2026-12-07.md)
 - [6 December 2026 — Kimberley Process sets its next governance agenda as Ghana takes the chair](daily-notes/2026-12-06.md)
