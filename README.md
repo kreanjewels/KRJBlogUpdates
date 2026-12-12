@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [12 December 2026 — Gujarat weighs dedicated incentives as lab-grown diamond exports overtake natural stones by volume](daily-notes/2026-12-12.md)
 - [11 December 2026 — India’s diamond market faces a split: jewellery holds up better than loose stones](daily-notes/2026-12-11.md)
 - [10 December 2026 — Everyday lab-grown diamond wear gains visibility in Bengaluru](daily-notes/2026-12-10.md)
 - [9 December 2026 — Richemont’s uncertainty adds a new obstacle to the proposed De Beers sale](daily-notes/2026-12-09.md)
