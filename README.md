@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [14 December 2026 — South Africa’s diamond output falls 74.5% in October as mine retrenchment deepens](daily-notes/2026-12-14.md)
 - [13 December 2026 — India’s gem and jewellery exports rise 5.79% as GJEPC sees a possible FY27 recovery](daily-notes/2026-12-13.md)
 - [12 December 2026 — Gujarat weighs dedicated incentives as lab-grown diamond exports overtake natural stones by volume](daily-notes/2026-12-12.md)
 - [11 December 2026 — India’s diamond market faces a split: jewellery holds up better than loose stones](daily-notes/2026-12-11.md)
