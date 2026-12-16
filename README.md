@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [16 December 2026 — India–US interim trade deal gives gem and jewellery exports a potential tariff reset](daily-notes/2026-12-16.md)
 - [15 December 2026 — India–US interim trade agreement opens a new route for gem and jewellery exports](daily-notes/2026-12-15.md)
 - [14 December 2026 — South Africa’s diamond output falls 74.5% in October as mine retrenchment deepens](daily-notes/2026-12-14.md)
 - [13 December 2026 — India’s gem and jewellery exports rise 5.79% as GJEPC sees a possible FY27 recovery](daily-notes/2026-12-13.md)
