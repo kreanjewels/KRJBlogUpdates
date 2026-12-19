@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [19 December 2026 — Argyle pink diamond specialists form provenance foundation as the mine’s legacy moves further into the secondary market](daily-notes/2026-12-19.md)
 - [18 December 2026 — De Beers trims 2027 rough-diamond allocations as supply strategy tightens](daily-notes/2026-12-18.md)
 - [16 December 2026 — India–US interim trade deal gives gem and jewellery exports a potential tariff reset](daily-notes/2026-12-16.md)
 - [15 December 2026 — India–US interim trade agreement opens a new route for gem and jewellery exports](daily-notes/2026-12-15.md)
