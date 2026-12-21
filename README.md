@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [21 December 2026 — IGI signals a bigger role for independent certification as lab-grown diamond demand expands](daily-notes/2026-12-21.md)
 - [20 December 2026 — Surat’s diamond brokers resist a forced move to the new bourse, exposing a critical trading-logistics gap](daily-notes/2026-12-20.md)
 
 - [19 December 2026 — Argyle pink diamond specialists form provenance foundation as the mine’s legacy moves further into the secondary market](daily-notes/2026-12-19.md)
