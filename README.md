@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [25 December 2026 — Surat's first foreign rough-diamond auction tests India's bid to bring trading home](daily-notes/2026-12-25.md)
 - [23 December 2026 — Surat diamond brokers end strike, but the fight over a single trading hub remains unresolved](daily-notes/2026-12-23.md)
 - [22 December 2026 — Tanishq turns in-store diamond screening into a consumer trust campaign](daily-notes/2026-12-22.md)
 - [21 December 2026 — IGI signals a bigger role for independent certification as lab-grown diamond demand expands](daily-notes/2026-12-21.md)
