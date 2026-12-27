@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [27 December 2026 — Surat LGD unit reports ₹1.57 crore stock shortfall; police book former manager](daily-notes/2026-12-27.md)
 - [26 December 2026 — China's lab-grown diamond capacity and weakening natural-diamond demand intensify market pressure](daily-notes/2026-12-26.md)
 - [25 December 2026 — Surat's first foreign rough-diamond auction tests India's bid to bring trading home](daily-notes/2026-12-25.md)
 - [23 December 2026 — Surat diamond brokers end strike, but the fight over a single trading hub remains unresolved](daily-notes/2026-12-23.md)
