@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [30 December 2026 — Surat completes its first rough-diamond sale, turning India’s trading ambition into a transaction](daily-notes/2026-12-30.md)
 - [29 December 2026 — Surat’s first domestic rough-diamond sale puts India’s trading ambition to the test](daily-notes/2026-12-29.md)
 
 - [27 December 2026 — Surat LGD unit reports ₹1.57 crore stock shortfall; police book former manager](daily-notes/2026-12-27.md)
