@@ -6,6 +6,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 ## Daily notes
 
+- [2 January 2027 — Indian jewellers enter 2027 with flat-demand warning as high gold prices reshape product mix](daily-notes/2027-01-02.md)
 - [1 January 2027 — Diamond and jewellery market briefing: selective natural-diamond demand and trading-centre reinvention](daily-notes/2027-01-01.md)
 - [31 December 2026 — Delhi consumer commission orders insurer to pay for lost 1.25-carat solitaire](daily-notes/2026-12-31.md)
 - [30 December 2026 — Surat completes its first rough-diamond sale, turning India’s trading ambition into a transaction](daily-notes/2026-12-30.md)
