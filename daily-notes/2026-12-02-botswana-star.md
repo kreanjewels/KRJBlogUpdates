@@ -147,3 +147,12 @@ The most durable advantage is likely to come from a combination of accurate prod
 **The Botswana Star: Christie’s, De Beers and Diacore put a 1,098-carat rough diamond on a public journey to Geneva** should be read as a signal to examine market behaviour, operating assumptions and customer priorities more closely. It does not, by itself, establish a universal trend or guarantee a particular outcome. The responsible commercial response is to validate the signal, identify the affected products and customer segments, protect working capital and maintain clear communication.
 
 For jewellery and diamond businesses, this approach provides a practical balance between opportunity and caution. It allows management to act when evidence is sufficient while leaving room to revise the plan as better information becomes available.
+
+## Sources
+
+The following are stable public sources for background research. They provide industry context and reference material, not a claim that a particular article was published on the date of this archive entry.
+
+1. **Gemological Institute of America** — Gem and diamond education: https://www.gia.edu/gem-encyclopedia
+2. **International Gemological Institute** — Diamond and gemstone education: https://www.igi.org/
+3. **De Beers Group** — Natural-diamond industry information: https://www.debeersgroup.com/
+4. **Rapaport** — Diamond-market reporting: https://www.rapaport.com/

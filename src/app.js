@@ -129,7 +129,11 @@
     const rows = filtered();
     const th = (key, label, cls = "") => `<th class="${cls}" aria-sort="${filters.sort === key ? (filters.dir > 0 ? "ascending" : "descending") : "none"}">
       <button type="button" data-sort="${key}">${label}${filters.sort === key ? (filters.dir > 0 ? " ▲" : " ▼") : ""}</button></th>`;
-    document.getElementById("results").innerHTML = `<p>${rows.length} of ${notes.length} notes</p>
+    if (!rows.length) {
+      document.getElementById("results").innerHTML = `<div class="card empty"><h2>No notes match these filters</h2><p>Try a shorter search or <button type="button" data-reset>clear all filters</button>.</p></div>`;
+      return;
+    }
+    document.getElementById("results").innerHTML = `<p role="status">${rows.length} of ${notes.length} notes</p>
       <div class="card scroll"><table><thead><tr>${th("date", "Date")}${th("title", "Title")}${th("regionText", "Region", "opt")}${th("type", "Coverage", "opt")}${th("words", "Words", "num")}<th class="num opt">Sources</th></tr></thead>
       <tbody>${rows.map((n) => `<tr><td class="date">${fmt(n.date)}</td>
         <td>${noteLink(n)}<div class="excerpt">${esc(n.excerpt)}</div>${n.issues.map((i) => `<span class="tag flag">${esc(i)}</span>`).join("")}</td>
@@ -155,7 +159,7 @@
     const first = dates()[0], last = dates().at(-1);
     const months = [...new Set(allDays().map((d) => d.slice(0, 7)))].reverse();
     return `<h1>Publishing calendar</h1>
-      <p>Filled days have notes (the number shows how many when more than one). Dashed days are gaps.</p>
+      <p class="legend"><span><i class="sw have"></i>Has a note (number = count when more than one)</span><span><i class="sw gap"></i>Missing day</span><span><i class="sw off"></i>Outside range</span></p>
       <div class="months">${months.map((m) => {
         const [y, mo] = m.split("-").map(Number);
         const lead = (day(m + "-01").getUTCDay() + 6) % 7;
@@ -163,7 +167,7 @@
         let cells = ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"].map((d) => `<span class="dow">${d}</span>`).join("") + "<span></span>".repeat(lead);
         for (let i = 1; i <= total; i++) {
           const d = `${m}-${String(i).padStart(2, "0")}`, list = byDate.get(d);
-          if (list) cells += `<a href="${list.length > 1 ? `#/notes?from=${d}&to=${d}` : `#/note/${list[0].id}`}" data-tip="${esc(fmt(d) + ": " + list.map((n) => n.title).join(" · "))}">${i}${list.length > 1 ? `<small> ×${list.length}</small>` : ""}</a>`;
+          if (list) cells += `<a aria-label="${fmt(d)}: ${list.length} note${list.length === 1 ? "" : "s"}" href="${list.length > 1 ? `#/notes?from=${d}&to=${d}` : `#/note/${list[0].id}`}" data-tip="${esc(fmt(d) + ": " + list.map((n) => n.title).join(" · "))}">${i}${list.length > 1 ? `<small> ×${list.length}</small>` : ""}</a>`;
           else cells += d < first || d > last ? `<span class="off">${i}</span>` : `<span class="gap" data-tip="${fmt(d)}: no note">${i}</span>`;
         }
         return `<section class="card"><h2>${monthName(m)}</h2><div class="cal">${cells}</div></section>`;
@@ -196,6 +200,7 @@
     const i = notes.findIndex((n) => n.id === id);
     if (i < 0) return `<h1>Note not found</h1><a href="#/notes">Back to all notes</a>`;
     const n = notes[i], newer = notes[i - 1], older = notes[i + 1];
+    document.title = n.title + " · KRJ Blog Archive";
     return `<article>
       <div class="pager"><span>${older ? `<a href="#/note/${older.id}">← Older</a>` : ""}</span><a href="#/notes">All notes</a><span>${newer ? `<a href="#/note/${newer.id}">Newer →</a>` : ""}</span></div>
       <div class="card"><h1>${esc(n.title)}</h1>
@@ -217,8 +222,10 @@
       new URLSearchParams(query).forEach((v, k) => { if (k in filters) filters[k] = v; });
     }
     const views = { overview, notes: notesView, calendar, audit, sources };
+    const names = { notes: "Notes", calendar: "Calendar", audit: "Audit", sources: "Sources" };
     app.innerHTML = view === "note" ? reader(decodeURIComponent(id || "")) : (views[view] || overview)();
     if (view === "notes") results();
+    document.title = (view === "note" ? "Note" : names[view] || "Overview") + " · KRJ Blog Archive";
     document.querySelectorAll("nav a").forEach((a) => a.toggleAttribute("aria-current", a.hash === "#/" + (view === "note" ? "notes" : view)));
     tip.hidden = true;
     window.scrollTo(0, 0);
@@ -239,7 +246,7 @@
       filters.sort = k;
       results();
     } else if (e.target.id === "csv") exportCsv();
-    else if (e.target.id === "reset") {
+    else if (e.target.id === "reset" || e.target.closest("[data-reset]")) {
       Object.assign(filters, { q: "", month: "", region: "", topic: "", issue: "", domain: "", from: "", to: "", sort: "date", dir: -1 });
       history.replaceState(null, "", "#/notes");
       route();
@@ -255,12 +262,32 @@
   });
 
   const store = (v) => { try { return v ? localStorage.setItem("theme", v) : localStorage.getItem("theme"); } catch { return null; } };
-  if (store()) document.documentElement.dataset.theme = store();
-  document.getElementById("theme").addEventListener("click", () => {
+  const themeBtn = document.getElementById("theme");
+  const isDark = () => {
     const root = document.documentElement;
-    const dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
-    store((root.dataset.theme = dark ? "light" : "dark"));
+    return root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  };
+  const paintTheme = () => {
+    themeBtn.textContent = isDark() ? "☀ Light" : "☾ Dark";
+    themeBtn.setAttribute("aria-label", isDark() ? "Switch to light theme" : "Switch to dark theme");
+  };
+  if (store()) document.documentElement.dataset.theme = store();
+  paintTheme();
+  themeBtn.addEventListener("click", () => {
+    store((document.documentElement.dataset.theme = isDark() ? "light" : "dark"));
+    paintTheme();
   });
+
+  // Tooltips also appear on keyboard focus, not only on mouse hover.
+  const showTip = (el) => {
+    tip.textContent = el.dataset.tip;
+    const r = el.getBoundingClientRect();
+    tip.hidden = false;
+    tip.style.left = Math.max(8, Math.min(r.left, innerWidth - tip.offsetWidth - 8)) + "px";
+    tip.style.top = r.bottom + 8 + "px";
+  };
+  document.addEventListener("focusin", (e) => { const el = e.target.closest?.("[data-tip]"); if (el) showTip(el); });
+  document.addEventListener("focusout", () => { tip.hidden = true; });
 
   async function start() {
     const embedded = document.getElementById("data");

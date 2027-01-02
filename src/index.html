@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dated archive of Markdown notes on diamond, jewellery, gemstone and luxury-retail market developments.">
+<meta name="theme-color" content="#f9f9f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0d" media="(prefers-color-scheme: dark)">
 <title>KRJ Blog Archive</title>
 <!--web-->
 <link rel="manifest" href="manifest.webmanifest">
@@ -11,20 +14,22 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#app">Skip to content</a>
 <header>
   <a class="brand" href="#/overview">◆ KRJ Blog Archive</a>
-  <nav>
+  <nav aria-label="Main">
     <a href="#/overview">Overview</a>
     <a href="#/notes">Notes</a>
     <a href="#/calendar">Calendar</a>
     <a href="#/audit">Audit</a>
     <a href="#/sources">Sources</a>
   </nav>
-  <button id="theme" type="button">Light / dark</button>
+  <button id="theme" type="button">Theme</button>
 </header>
-<main id="app">Loading…</main>
+<main id="app" tabindex="-1"><p class="loading">Loading the archive…</p></main>
 <footer id="foot"></footer>
-<div id="tip" hidden></div>
+<noscript><p class="nojs">This archive needs JavaScript to display the notes.</p></noscript>
+<div id="tip" role="tooltip" hidden></div>
 <script src="app.js"></script>
 </body>
 </html>
