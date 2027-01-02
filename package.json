@@ -1,0 +1,12 @@
+{
+  "name": "krj-blog-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive dashboard for the KRJ daily notes",
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  }
+}

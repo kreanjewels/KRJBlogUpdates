@@ -11,10 +11,12 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 - [31 December 2026 — Delhi consumer commission orders insurer to pay for lost 1.25-carat solitaire](daily-notes/2026-12-31.md)
 - [30 December 2026 — Surat completes its first rough-diamond sale, turning India’s trading ambition into a transaction](daily-notes/2026-12-30.md)
 - [29 December 2026 — Surat’s first domestic rough-diamond sale puts India’s trading ambition to the test](daily-notes/2026-12-29.md)
+- [28 December 2026 — Surat prepares for its rough-diamond sale as inventory risk and a police case test the sector](daily-notes/2026-12-28.md)
 
 - [27 December 2026 — Surat LGD unit reports ₹1.57 crore stock shortfall; police book former manager](daily-notes/2026-12-27.md)
 - [26 December 2026 — China's lab-grown diamond capacity and weakening natural-diamond demand intensify market pressure](daily-notes/2026-12-26.md)
 - [25 December 2026 — Surat's first foreign rough-diamond auction tests India's bid to bring trading home](daily-notes/2026-12-25.md)
+- [24 December 2026 — Festive trade pause returns attention to Surat's broker network and diamond liquidity](daily-notes/2026-12-24.md)
 - [23 December 2026 — Surat diamond brokers end strike, but the fight over a single trading hub remains unresolved](daily-notes/2026-12-23.md)
 - [22 December 2026 — Tanishq turns in-store diamond screening into a consumer trust campaign](daily-notes/2026-12-22.md)
 - [21 December 2026 — IGI signals a bigger role for independent certification as lab-grown diamond demand expands](daily-notes/2026-12-21.md)
@@ -22,6 +24,7 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 
 - [19 December 2026 — Argyle pink diamond specialists form provenance foundation as the mine’s legacy moves further into the secondary market](daily-notes/2026-12-19.md)
 - [18 December 2026 — De Beers trims 2027 rough-diamond allocations as supply strategy tightens](daily-notes/2026-12-18.md)
+- [17 December 2026 — India–US trade agreement sharpens the export-planning agenda for gem and jewellery businesses](daily-notes/2026-12-17.md)
 - [16 December 2026 — India–US interim trade deal gives gem and jewellery exports a potential tariff reset](daily-notes/2026-12-16.md)
 - [15 December 2026 — India–US interim trade agreement opens a new route for gem and jewellery exports](daily-notes/2026-12-15.md)
 - [14 December 2026 — South Africa’s diamond output falls 74.5% in October as mine retrenchment deepens](daily-notes/2026-12-14.md)
@@ -90,3 +93,12 @@ The archive covers rough and polished trade, retail, mining, auctions, policy an
 - [3 December 2026 — Southern African beneficiation and skills](daily-notes/2026-12-03-africa.md)
 - [4 December 2026 — New York provenance-led diamond retail](daily-notes/2026-12-04-new-york.md)
 
+
+## Dashboard
+
+An interactive view of the whole archive: overview, search and filters, calendar, content audit, sources and a reader. It needs [Node.js](https://nodejs.org) and no packages.
+
+- **Static app:** run `open-archive.cmd` (or `node build.mjs`) and open `dist/krj-blog-archive.html`. It is one self-contained file that works offline.
+- **Web app:** run `node serve.mjs` and open http://localhost:8080.
+- **Online (Vercel):** import this repository at https://vercel.com/new and deploy with the default settings; `vercel.json` supplies the build. Each push to `main` then redeploys.
+- **Online (GitHub Pages, optional):** set Settings → Pages → source to **GitHub Actions**, then run the "Publish blog dashboard" workflow by hand.
